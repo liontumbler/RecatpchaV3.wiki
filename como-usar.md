@@ -4,9 +4,9 @@ ejemplo en html de como usar recaptcha
     <script src="../recapchaV3/recaptchaV3.js"></script>
 </pre>
 
-<pre>
+
     <div id="recaptcha"></div>
-</pre>
+
 
 <pre>
 <script type="text/javascript">
