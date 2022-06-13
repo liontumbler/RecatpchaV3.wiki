@@ -1,12 +1,10 @@
 ejemplo en html de como usar recaptcha
 
 <pre>
-    <script src="../recapchaV3/recaptchaV3.js"></script>
+<script src="../recapchaV3/recaptchaV3.js"></script>
 </pre>
 
-
-    <div id="recaptcha"></div>
-
+<div id="recaptcha"></div>
 
 <pre>
 <script type="text/javascript">
